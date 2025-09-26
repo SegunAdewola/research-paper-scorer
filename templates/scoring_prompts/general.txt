@@ -1,0 +1,25 @@
+Score this research paper on the following dimensions (1-10 scale):
+
+1. Novelty: How novel is the research approach or findings?
+2. Methodology: How rigorous is the experimental design and methodology?
+3. Impact: What is the potential real-world impact or significance?
+4. Clarity: How well-written, clear, and well-structured is the paper?
+
+For each dimension, provide:
+- Score (1-10, where 10 is excellent)
+- Brief justification (1-2 sentences)
+
+Also provide:
+- Overall Summary (2-3 sentences about the paper's main contribution)
+- Key Findings (1-2 key results or conclusions)
+
+Format your response as JSON:
+{
+  "summary": "Brief overall summary of the paper...",
+  "key_findings": "Main findings and results...",
+  "novelty": {"score": X, "justification": "..."},
+  "methodology": {"score": X, "justification": "..."},
+  "impact": {"score": X, "justification": "..."},
+  "clarity": {"score": X, "justification": "..."},
+  "average_score": X.X
+}

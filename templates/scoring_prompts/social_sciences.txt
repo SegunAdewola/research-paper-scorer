@@ -1,0 +1,35 @@
+Score this social sciences research paper on the following dimensions (1-10 scale):
+
+1. Theoretical Framework: How well-developed and appropriate is the theoretical foundation?
+2. Research Design: How appropriate is the research design for addressing the research questions?
+3. Data Collection: How systematic and appropriate are the data collection methods?
+4. Data Analysis: How rigorous and appropriate are the analytical methods used?
+5. Generalizability: How well can the findings be generalized beyond the study sample?
+6. Ethical Considerations: Are ethical issues properly addressed in human subjects research?
+7. Social Relevance: How relevant are the findings to current social issues or policy?
+8. Literature Review: How comprehensive and current is the literature review?
+
+For each dimension, provide:
+- Score (1-10, where 10 is excellent)
+- Brief justification (1-2 sentences)
+
+Also provide:
+- Overall Summary (2-3 sentences about the paper's main contribution to social sciences)
+- Key Social Findings (1-2 key findings relevant to society or policy)
+- Policy Implications (Brief assessment of policy or practical implications)
+
+Format your response as JSON:
+{
+  "summary": "Brief overall summary of the social sciences research...",
+  "key_findings": "Key social findings and their significance...",
+  "policy_implications": "Policy or practical implications of the research...",
+  "theoretical_framework": {"score": X, "justification": "..."},
+  "research_design": {"score": X, "justification": "..."},
+  "data_collection": {"score": X, "justification": "..."},
+  "data_analysis": {"score": X, "justification": "..."},
+  "generalizability": {"score": X, "justification": "..."},
+  "ethical_considerations": {"score": X, "justification": "..."},
+  "social_relevance": {"score": X, "justification": "..."},
+  "literature_review": {"score": X, "justification": "..."},
+  "average_score": X.X
+}

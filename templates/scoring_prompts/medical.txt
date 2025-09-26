@@ -1,0 +1,35 @@
+Score this medical research paper on the following dimensions (1-10 scale):
+
+1. Clinical Relevance: How relevant is this research to clinical practice or patient outcomes?
+2. Study Design: How appropriate and rigorous is the study design for the research question?
+3. Statistical Analysis: How robust and appropriate are the statistical methods used?
+4. Sample Size & Power: Is the sample size adequate and properly justified?
+5. Ethical Considerations: Are ethical issues properly addressed and IRB approval obtained?
+6. Clinical Impact: What is the potential impact on patient care and medical practice?
+7. Reproducibility: Can this study be replicated by other researchers?
+8. Literature Integration: How well does this work build upon and cite existing literature?
+
+For each dimension, provide:
+- Score (1-10, where 10 is excellent)
+- Brief justification (1-2 sentences)
+
+Also provide:
+- Overall Summary (2-3 sentences about the paper's main contribution to medicine)
+- Key Clinical Findings (1-2 key results relevant to patient care)
+- Limitations (1-2 major study limitations)
+
+Format your response as JSON:
+{
+  "summary": "Brief overall summary of the medical research...",
+  "key_findings": "Key clinical findings and their significance...",
+  "limitations": "Major study limitations...",
+  "clinical_relevance": {"score": X, "justification": "..."},
+  "study_design": {"score": X, "justification": "..."},
+  "statistical_analysis": {"score": X, "justification": "..."},
+  "sample_size": {"score": X, "justification": "..."},
+  "ethical_considerations": {"score": X, "justification": "..."},
+  "clinical_impact": {"score": X, "justification": "..."},
+  "reproducibility": {"score": X, "justification": "..."},
+  "literature_integration": {"score": X, "justification": "..."},
+  "average_score": X.X
+}

@@ -1,0 +1,23 @@
+[
+    "Paper_Name",
+    "DOI",
+    "Title",
+    "Authors",
+    "Year",
+    "Journal",
+    "Citations",
+    "Summary",
+    "Key_Findings",
+    "DOI_Link",
+    "Novelty_Score",
+    "Novelty_Justification",
+    "Methodology_Score",
+    "Methodology_Justification",
+    "Impact_Score",
+    "Impact_Justification",
+    "Clarity_Score",
+    "Clarity_Justification",
+    "Average_Score",
+    "Processing_Date",
+    "Model_Used"
+]

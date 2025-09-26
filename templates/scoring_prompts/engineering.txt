@@ -1,0 +1,35 @@
+Score this engineering research paper on the following dimensions (1-10 scale):
+
+1. Technical Innovation: How novel and innovative are the technical contributions?
+2. Experimental Validation: How comprehensive and rigorous is the experimental validation?
+3. Practical Applicability: How applicable is this work to real-world engineering problems?
+4. Performance Metrics: Are appropriate performance metrics used and clearly reported?
+5. Reproducibility: Can other engineers reproduce the results with the information provided?
+6. Scalability: How well would this approach scale to larger or different systems?
+7. Comparison with Existing Solutions: How does this work compare with state-of-the-art approaches?
+8. Engineering Rigor: How rigorous are the engineering methods and analysis?
+
+For each dimension, provide:
+- Score (1-10, where 10 is excellent)
+- Brief justification (1-2 sentences)
+
+Also provide:
+- Overall Summary (2-3 sentences about the paper's main engineering contribution)
+- Key Technical Achievements (1-2 key technical results or innovations)
+- Implementation Details (Brief assessment of implementation quality)
+
+Format your response as JSON:
+{
+  "summary": "Brief overall summary of the engineering research...",
+  "key_achievements": "Key technical achievements and innovations...",
+  "implementation_quality": "Assessment of implementation details and quality...",
+  "technical_innovation": {"score": X, "justification": "..."},
+  "experimental_validation": {"score": X, "justification": "..."},
+  "practical_applicability": {"score": X, "justification": "..."},
+  "performance_metrics": {"score": X, "justification": "..."},
+  "reproducibility": {"score": X, "justification": "..."},
+  "scalability": {"score": X, "justification": "..."},
+  "comparison_existing": {"score": X, "justification": "..."},
+  "engineering_rigor": {"score": X, "justification": "..."},
+  "average_score": X.X
+}
